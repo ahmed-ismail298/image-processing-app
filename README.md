@@ -55,11 +55,12 @@ image-processing-app/
 
 ## ⚙️ Setup Instructions
 
-1. **Clone the repository**
+1. Clone the repository:
 
-   ```bash
-  git clone https://github.com/ahmed-ismail298/image-processing-app.git
-  cd image-processing-app
+```bash
+git clone https://github.com/ahmed-ismail298/image-processing-app.git
+cd image-processing-app
+```
 
 ## Install dependencies
 npm install
