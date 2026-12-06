@@ -58,8 +58,8 @@ image-processing-app/
 1. **Clone the repository**
 
    ```bash
-   git clone https://github.com/herobrinic/image-processing-app.git
-   cd image-processing-app
+  git clone https://github.com/ahmed-ismail298/image-processing-app.git
+  cd image-processing-app
 
 ## Install dependencies
 npm install
